@@ -16,7 +16,7 @@ I drove the car right onto the beach and got stuck in the sand.
 
 ## Del Rio
 
-It was an around 8-hour drive from [Big Bend National Park](/posts/2024-01-01-big-bend-national-park/) to Corpus Christi, and I decided to take a pit stop on the way in Del Rio, roughly the midpoint of the route. The town of Del Rio is quite large, being a border town to Mexico, and you can see a lot of Mexican cultural influences here, such as most names. For instance, the town Del Rio is named in Spanish. We didn't do much in the town but visiting the Amistad National Recreational Area, which is a vast artificial lake created by a dam near the border. The water level varies a lot when the dam releases or stops water from the upstream Rio Grande, which we just saw in Big Bend National Park.
+It was an around 8-hour drive from Big Bend National Park to Corpus Christi, and I decided to take a pit stop on the way in Del Rio, roughly the midpoint of the route. The town of Del Rio is quite large, being a border town to Mexico, and you can see a lot of Mexican cultural influences here, such as most names. For instance, the town Del Rio is named in Spanish. We didn't do much in the town but visiting the Amistad National Recreational Area, which is a vast artificial lake created by a dam near the border. The water level varies a lot when the dam releases or stops water from the upstream Rio Grande, which we just saw in Big Bend National Park.
 
 It was quite amazing to see how a small stream of river becomes a huge vast reservoir hundreds of miles away, where I had just swam in the park. Probably due to the weather, the lake had an interesting milky white-ish color when we visited.
 
